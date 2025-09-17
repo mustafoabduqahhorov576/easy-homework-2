@@ -1,0 +1,766 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:opsz,wght@9..40,100..1000&family=Inter:opsz,wght@14..32,100..900&family=Public+Sans:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 1280px;
+    margin: 0 auto;
+}
+
+nav {
+    padding: 48px 0px;
+    background: var(--colors-neutral-900, #02012C);
+
+    .container {
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            h4 {
+                font-family: Public Sans;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 32px;
+                line-height: 120%;
+                letter-spacing: 0px;
+                color: #FFFFFF;
+            }
+        }
+    }
+}
+
+main {
+    margin-top: 80px;
+
+    .container {
+        .wrapper {
+            height: 325px;
+            border-bottom: 1px solid #E0E4EA;
+
+            .text_wrapper {
+                width: 290px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h1 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 600;
+                font-style: Italic;
+                font-size: 96px;
+                line-height: 100%;
+                letter-spacing: -2%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper1 {
+            height: 195px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 290px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h2 {
+                margin-top: 24px;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 52px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper2 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 290px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h3 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 300;
+                font-style: Light;
+                font-size: 32px;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper3 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 290px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h4 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 28px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper4 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 290px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h5 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 20px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper5 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 340px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h5 {
+                margin-top: 24px;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 20px;
+                line-height: 120%;
+                letter-spacing: 0%;
+
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper6 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 340px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h6 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 18px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper7 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 340px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h6 {
+                margin-top: 24px;
+                font-family: DM Sans;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 18px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+
+        .wrapper8 {
+            height: 165px;
+            border-bottom: 1px solid #E0E4EA;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+            .text_wrapper {
+                width: 340px;
+                display: flex;
+                justify-content: space-between;
+
+                .text {
+                    font-family: "Inter", sans-serif;
+                    color: #02012C;
+                }
+
+                img {
+                    width: 8px;
+                    height: 26px;
+
+                }
+
+                p {
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    line-height: 26px;
+                    color: #02012C;
+                    letter-spacing: 0px;
+                }
+            }
+
+            h6 {
+                margin-top: 24px;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 120%;
+                letter-spacing: 0%;
+                color: #02012C;
+            }
+
+            .cards_wrapper {
+                display: flex;
+                gap: 16px;
+                padding-top: 24px;
+
+                .cards {
+                    gap: 8px;
+                    padding-right: 16px;
+                    padding-bottom: 4px;
+                    padding-left: 16px;
+                    border-radius: 8px;
+                    border: 1px solid #CACFD8;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    p {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        font-family: "Inter", sans-serif;
+                    }
+
+                    .px {
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #02012C;
+                        font-family: "Inter", sans-serif;
+                    }
+                }
+            }
+        }
+    }
+}

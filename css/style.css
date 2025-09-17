@@ -1,0 +1,772 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:opsz,wght@9..40,100..1000&family=Inter:opsz,wght@14..32,100..900&family=Public+Sans:wght@100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+nav {
+  padding: 48px 0px;
+  background: var(--colors-neutral-900, #02012C);
+}
+nav .container .navigation {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+nav .container .navigation h4 {
+  font-family: Public Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 120%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+
+main {
+  margin-top: 80px;
+}
+main .container .wrapper {
+  height: 325px;
+  border-bottom: 1px solid #E0E4EA;
+}
+main .container .wrapper .text_wrapper {
+  width: 290px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper h1 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 600;
+  font-style: Italic;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  color: #02012C;
+}
+main .container .wrapper .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper1 {
+  height: 195px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper1 .text_wrapper {
+  width: 290px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper1 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper1 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper1 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper1 h2 {
+  margin-top: 24px;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 52px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper1 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper1 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper1 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper1 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper2 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper2 .text_wrapper {
+  width: 290px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper2 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper2 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper2 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper2 h3 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper2 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper2 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper2 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper2 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper3 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper3 .text_wrapper {
+  width: 290px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper3 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper3 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper3 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper3 h4 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 28px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper3 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper3 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper3 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper3 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper4 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper4 .text_wrapper {
+  width: 290px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper4 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper4 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper4 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper4 h5 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper4 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper4 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper4 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper4 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper5 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper5 .text_wrapper {
+  width: 340px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper5 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper5 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper5 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper5 h5 {
+  margin-top: 24px;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper5 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper5 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper5 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper5 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper6 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper6 .text_wrapper {
+  width: 340px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper6 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper6 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper6 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper6 h6 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper6 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper6 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper6 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper6 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper7 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper7 .text_wrapper {
+  width: 340px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper7 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper7 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper7 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper7 h6 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper7 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper7 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper7 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper7 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper8 {
+  height: 165px;
+  border-bottom: 1px solid #E0E4EA;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .container .wrapper8 .text_wrapper {
+  width: 340px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+main .container .wrapper8 .text_wrapper .text {
+  font-family: "Inter", sans-serif;
+  color: #02012C;
+}
+main .container .wrapper8 .text_wrapper img {
+  width: 8px;
+  height: 26px;
+}
+main .container .wrapper8 .text_wrapper p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  color: #02012C;
+  letter-spacing: 0px;
+}
+main .container .wrapper8 h6 {
+  margin-top: 24px;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #02012C;
+}
+main .container .wrapper8 .cards_wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 16px;
+  padding-top: 24px;
+}
+main .container .wrapper8 .cards_wrapper .cards {
+  gap: 8px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  border-radius: 8px;
+  border: 1px solid #CACFD8;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+main .container .wrapper8 .cards_wrapper .cards p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-family: "Inter", sans-serif;
+}
+main .container .wrapper8 .cards_wrapper .cards .px {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #02012C;
+  font-family: "Inter", sans-serif;
+}
